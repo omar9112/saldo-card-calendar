@@ -64,10 +64,21 @@
                 "Walmart",
                 "Target"
               ]
+            },
+            {
+              "label": "Home improvement stores",
+              "kinds": [
+                "home-improvement"
+              ]
+            },
+            {
+              "label": "Department stores",
+              "kinds": [
+                "department-stores"
+              ]
             }
           ],
           "activation": true,
-          "note": "Home improvement stores and department stores are also 5% this quarter; Saldo has no kind for them yet, so they are not counted.",
           "source": "https://www.capitalone.com/about/newsroom/discover-reveals-5-percent-cash-back-categories-for-q1-2027/"
         }
       ]
