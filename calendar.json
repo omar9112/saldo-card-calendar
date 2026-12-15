@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "updated": "2026-12-15",
+  "programs": [
+    {
+      "id": "discover-5",
+      "name": "Discover 5% quarterly categories",
+      "cardIds": [
+        "us-discover-it-cash-back",
+        "us-discover-it-nhl",
+        "us-discover-it-student-cash-back",
+        "us-capital-one-discover-it-balance-transfer"
+      ],
+      "quarters": [
+        {
+          "quarter": "2026-Q4",
+          "start": "2026-10-01",
+          "end": "2026-12-31",
+          "rateBps": 500,
+          "cap": {
+            "amount": 150000,
+            "period": "quarter"
+          },
+          "categories": [
+            {
+              "label": "Entertainment",
+              "kinds": [
+                "entertainment"
+              ]
+            },
+            {
+              "label": "Restaurants",
+              "kinds": [
+                "dining"
+              ]
+            },
+            {
+              "label": "Utilities",
+              "kinds": [
+                "utilities"
+              ]
+            }
+          ],
+          "activation": true,
+          "source": "https://www.discover.com/credit-cards/cash-back/cashback-calendar.html"
+        }
+      ]
+    },
+    {
+      "id": "chase-freedom-5",
+      "name": "Chase Freedom 5% quarterly categories",
+      "cardIds": [
+        "us-chase-freedom-flex"
+      ],
+      "quarters": [
+        {
+          "quarter": "2026-Q4",
+          "start": "2026-10-01",
+          "end": "2026-12-31",
+          "rateBps": 500,
+          "cap": {
+            "amount": 150000,
+            "period": "quarter"
+          },
+          "categories": [
+            {
+              "label": "Grocery stores (not Walmart or Target)",
+              "kinds": [
+                "groceries"
+              ],
+              "excludePayees": [
+                "Walmart",
+                "Target"
+              ]
+            },
+            {
+              "label": "Dining",
+              "kinds": [
+                "dining"
+              ]
+            },
+            {
+              "label": "American Red Cross",
+              "payees": [
+                "American Red Cross"
+              ]
+            }
+          ],
+          "activation": true,
+          "source": "https://media.chase.com/news/chase-freedom-2026-q4-categories"
+        }
+      ]
+    }
+  ]
+}
