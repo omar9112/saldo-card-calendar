@@ -88,6 +88,37 @@
           ],
           "activation": true,
           "source": "https://media.chase.com/news/chase-freedom-2026-q4-categories"
+        },
+        {
+          "quarter": "2027-Q1",
+          "start": "2027-01-01",
+          "end": "2027-03-31",
+          "rateBps": 500,
+          "cap": {
+            "amount": 150000,
+            "period": "quarter"
+          },
+          "categories": [
+            {
+              "label": "Grocery stores (not Walmart or Target)",
+              "kinds": [
+                "groceries"
+              ],
+              "excludePayees": [
+                "Walmart",
+                "Target"
+              ]
+            },
+            {
+              "label": "Top streaming services",
+              "kinds": [
+                "streaming"
+              ]
+            }
+          ],
+          "activation": true,
+          "note": "Only select streaming services qualify (Apple Music, Spotify, Netflix, Hulu, Max and others the issuer lists); Saldo counts any streaming purchase. Activate by March 14.",
+          "source": "https://media.chase.com/news/chase-freedom-2027-q1-categories"
         }
       ]
     }

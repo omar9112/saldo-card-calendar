@@ -1,0 +1,12 @@
+{
+  "discover-5": {
+    "pages": ["https://www.discover.com/credit-cards/cash-back/cashback-calendar.html"],
+    "read": "browser",
+    "note": "The calendar loads in the page with scripts, so open it in a real browser and read the quarter that is shown. The next quarter is announced about six weeks before it starts."
+  },
+  "chase-freedom-5": {
+    "pages": ["https://media.chase.com/news/chase-freedom-{year}-q{quarter}-categories"],
+    "read": "fetch",
+    "note": "The page for a quarter is announced about two weeks before it starts. Before that, the address answers with a page that says PAGE NOT FOUND."
+  }
+}
