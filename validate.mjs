@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 
-const KINDS = ["groceries", "dining", "gas", "travel", "transit", "online", "drugstores", "streaming", "wholesale", "entertainment", "utilities", "home-improvement", "department-stores"];
+const KINDS = ["groceries", "dining", "gas", "travel", "transit", "online", "drugstores", "streaming", "wholesale", "entertainment", "utilities", "home-improvement", "department-stores", "phone-internet", "fitness"];
 const problems = [];
 const bad = (where, msg) => problems.push(`${where}: ${msg}`);
 const doc = JSON.parse(readFileSync(new URL("./calendar.json", import.meta.url), "utf8"));
