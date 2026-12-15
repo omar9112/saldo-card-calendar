@@ -28,7 +28,7 @@ A **quarter**:
 | `activation` | `true` when the cardholder has to activate the quarter with the bank |
 | `note`, `source` | optional: a short note, and the issuer's announcement |
 
-A **category** has a `label` in the issuer's words and at least one of `kinds` (kinds of purchase Saldo knows: `groceries`, `dining`, `gas`, `travel`, `transit`, `online`, `drugstores`, `streaming`, `wholesale`, `entertainment`, `utilities`, `home-improvement`, `department-stores`) or `payees` (store names, for example `American Red Cross`). `excludeKinds` and `excludePayees` leave things out of that category, for example groceries except Walmart.
+A **category** has a `label` in the issuer's words and at least one of `kinds` (kinds of purchase Saldo knows: `groceries`, `dining`, `gas`, `travel`, `transit`, `online`, `drugstores`, `streaming`, `wholesale`, `entertainment`, `utilities`, `home-improvement`, `department-stores`, `phone-internet`, `fitness`) or `payees` (store names, for example `American Red Cross`). `excludeKinds` and `excludePayees` leave things out of that category, for example groceries except Walmart.
 
 Run `node validate.mjs` before you commit. A program or quarter that doesn't validate is ignored by Saldo, so one slip doesn't take the rest away.
 
