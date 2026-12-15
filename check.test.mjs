@@ -29,6 +29,12 @@ test("reports a missing quarter with the page to read, and cards that rotate but
   assert.deepEqual(r.uncoveredCards.map((c) => c.id), ["b"]);
 });
 
+test("a card the cardholder picks categories for counts as covered", () => {
+  const catalog = [{ id: "e", country: "us", status: "active", rewards: { categories: [{ label: "3% Spend Category (quarterly choice)" }] } }];
+  const r = report({ ...calendar, choices: [{ id: "c1", cardIds: ["e"] }] }, sources, catalog, "2026-12-15");
+  assert.deepEqual(r.uncoveredCards, []);
+});
+
 test("reads a page as text, and knows a page that isn't there even when it answers 200", () => {
   assert.equal(toText("<p>Hello&nbsp;<b>world</b></p><script>x()</script>"), "Hello \nworld");
   assert.equal(isMissing(200, "PAGE NOT FOUND | Example We regret to inform you"), true);
