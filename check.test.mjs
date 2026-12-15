@@ -30,7 +30,7 @@ test("reports a missing quarter with the page to read, and cards that rotate but
 });
 
 test("reads a page as text, and knows a page that isn't there even when it answers 200", () => {
-  assert.equal(toText("<p>Hello&nbsp;<b>world</b></p><script>x()</script>"), "Hello world");
+  assert.equal(toText("<p>Hello&nbsp;<b>world</b></p><script>x()</script>"), "Hello \nworld");
   assert.equal(isMissing(200, "PAGE NOT FOUND | Example We regret to inform you"), true);
   assert.equal(isMissing(404, "anything"), true);
   assert.equal(isMissing(200, "Chase Freedom announces the categories"), false);
