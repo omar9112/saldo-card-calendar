@@ -1,4 +1,4 @@
-// Says what needs doing: the next quarter of each program, and catalog cards that rotate but are in no program.
+// Says what needs doing: the next quarter of each program, and catalog cards that rotate but are in no program or choice.
 // Usage: node check.mjs [YYYY-MM-DD]   (prints JSON; exit 0 whatever it finds)
 import { readFileSync } from "node:fs";
 
@@ -33,7 +33,7 @@ export function report(calendar, sources, catalog, today) {
       }
     }
   }
-  const covered = new Set(calendar.programs.flatMap((p) => p.cardIds));
+  const covered = new Set([...calendar.programs, ...(calendar.choices ?? [])].flatMap((p) => p.cardIds));
   const uncovered = catalog
     .filter((c) => c.country === "us" && c.status === "active" && (c.rewards?.categories ?? []).some((r) => ROTATING.test(r.label ?? "")) && !covered.has(c.id))
     .map((c) => ({ id: c.id, name: c.name, issuer: c.issuer, label: c.rewards.categories.find((r) => ROTATING.test(r.label ?? "")).label }));

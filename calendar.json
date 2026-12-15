@@ -159,5 +159,143 @@
         }
       ]
     }
+  ],
+  "choices": [
+    {
+      "id": "td-cash",
+      "name": "TD Cash Spend Categories",
+      "cardIds": [
+        "us-td-cash"
+      ],
+      "tiers": [
+        {
+          "id": "tier-3",
+          "rateBps": 300,
+          "pick": 1,
+          "cap": null,
+          "options": [
+            {
+              "id": "dining",
+              "label": "Dining",
+              "kinds": [
+                "dining"
+              ],
+              "excludeKinds": [
+                "wholesale"
+              ]
+            },
+            {
+              "id": "entertainment",
+              "label": "Entertainment",
+              "kinds": [
+                "entertainment"
+              ],
+              "excludeKinds": [
+                "wholesale"
+              ]
+            },
+            {
+              "id": "gas",
+              "label": "Gas",
+              "kinds": [
+                "gas"
+              ],
+              "excludeKinds": [
+                "wholesale"
+              ]
+            },
+            {
+              "id": "groceries",
+              "label": "Grocery Stores",
+              "kinds": [
+                "groceries"
+              ],
+              "excludeKinds": [
+                "wholesale"
+              ]
+            },
+            {
+              "id": "travel",
+              "label": "Travel",
+              "kinds": [
+                "travel",
+                "transit"
+              ],
+              "excludeKinds": [
+                "wholesale"
+              ]
+            }
+          ],
+          "default": [
+            "dining"
+          ]
+        },
+        {
+          "id": "tier-2",
+          "rateBps": 200,
+          "pick": 1,
+          "cap": null,
+          "options": [
+            {
+              "id": "dining",
+              "label": "Dining",
+              "kinds": [
+                "dining"
+              ],
+              "excludeKinds": [
+                "wholesale"
+              ]
+            },
+            {
+              "id": "entertainment",
+              "label": "Entertainment",
+              "kinds": [
+                "entertainment"
+              ],
+              "excludeKinds": [
+                "wholesale"
+              ]
+            },
+            {
+              "id": "gas",
+              "label": "Gas",
+              "kinds": [
+                "gas"
+              ],
+              "excludeKinds": [
+                "wholesale"
+              ]
+            },
+            {
+              "id": "groceries",
+              "label": "Grocery Stores",
+              "kinds": [
+                "groceries"
+              ],
+              "excludeKinds": [
+                "wholesale"
+              ]
+            },
+            {
+              "id": "travel",
+              "label": "Travel",
+              "kinds": [
+                "travel",
+                "transit"
+              ],
+              "excludeKinds": [
+                "wholesale"
+              ]
+            }
+          ],
+          "default": [
+            "groceries"
+          ]
+        }
+      ],
+      "note": "Superstores and warehouse clubs earn 1%. Travel includes train tickets, bus lines, parking and tolls. A new card gets one change in its first 30 days.",
+      "source": "https://www.td.com/us/en/personal-banking/credit-cards/cash-card",
+      "terms": "https://www.td.com/content/dam/tdb/document/pdf/personal-banking/tdcash-personal-terms-en.pdf"
+    }
   ]
 }
