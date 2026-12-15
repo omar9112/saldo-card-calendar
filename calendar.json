@@ -9,7 +9,8 @@
         "us-discover-it-cash-back",
         "us-discover-it-nhl",
         "us-discover-it-student-cash-back",
-        "us-capital-one-discover-it-balance-transfer"
+        "us-capital-one-discover-it-balance-transfer",
+        "us-discover-it-secured"
       ],
       "quarters": [
         {
@@ -43,6 +44,31 @@
           ],
           "activation": true,
           "source": "https://www.discover.com/credit-cards/cash-back/cashback-calendar.html"
+        },
+        {
+          "quarter": "2027-Q1",
+          "start": "2027-01-01",
+          "end": "2027-03-31",
+          "rateBps": 500,
+          "cap": {
+            "amount": 150000,
+            "period": "quarter"
+          },
+          "categories": [
+            {
+              "label": "Grocery stores (not Walmart or Target)",
+              "kinds": [
+                "groceries"
+              ],
+              "excludePayees": [
+                "Walmart",
+                "Target"
+              ]
+            }
+          ],
+          "activation": true,
+          "note": "Home improvement stores and department stores are also 5% this quarter; Saldo has no kind for them yet, so they are not counted.",
+          "source": "https://www.capitalone.com/about/newsroom/discover-reveals-5-percent-cash-back-categories-for-q1-2027/"
         }
       ]
     },

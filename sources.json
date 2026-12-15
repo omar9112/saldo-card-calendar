@@ -1,11 +1,15 @@
 {
   "discover-5": {
-    "pages": ["https://www.discover.com/credit-cards/cash-back/cashback-calendar.html"],
-    "read": "browser",
-    "note": "The calendar loads in the page with scripts, so open it in a real browser and read the quarter that is shown. The next quarter is announced about six weeks before it starts."
+    "pages": [
+      "https://www.capitalone.com/about/newsroom/"
+    ],
+    "read": "fetch",
+    "note": "Capital One owns Discover and publishes each quarter's announcement in its newsroom (\"Discover Reveals 5% Cash Back Categories for Qx YYYY\"), about a month ahead. Open the newsroom list, follow the link whose address contains discover-reveals-5-percent, and read it with read-page.mjs. Discover's own calendar page needs a browser and isn't needed."
   },
   "chase-freedom-5": {
-    "pages": ["https://media.chase.com/news/chase-freedom-{year}-q{quarter}-categories"],
+    "pages": [
+      "https://media.chase.com/news/chase-freedom-{year}-q{quarter}-categories"
+    ],
     "read": "fetch",
     "note": "The page for a quarter is announced about two weeks before it starts. Before that, the address answers with a page that says PAGE NOT FOUND."
   }
