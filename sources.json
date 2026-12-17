@@ -4,7 +4,7 @@
       "https://www.capitalone.com/about/newsroom/"
     ],
     "read": "fetch",
-    "note": "Capital One owns Discover and publishes each quarter's announcement in its newsroom (\"Discover Reveals 5% Cash Back Categories for Qx YYYY\"), about a month ahead. Open the newsroom list, follow the link whose address contains discover-reveals-5-percent, and read it with read-page.mjs. Discover's own calendar page needs a browser and isn't needed."
+    "note": "Capital One owns Discover and publishes each quarter's announcement in its newsroom (\"Discover Reveals 5% Cash Back Categories for Qx YYYY\"), about a month ahead. read-page.mjs drops links, so list them with: curl -s https://www.capitalone.com/about/newsroom/ | grep -oE '/about/newsroom/discover-reveals-5-percent[^\"\\\\]*' | sort -u. Read the address ending in the missing quarter (for example q2-2027) with read-page.mjs; if none does, it isn't published yet. Discover's own calendar page needs a browser and isn't needed."
   },
   "chase-freedom-5": {
     "pages": [
