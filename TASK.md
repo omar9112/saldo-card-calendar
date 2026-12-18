@@ -1,6 +1,6 @@
 # The quarterly task
 
-This is what the scheduled run does. It runs on the owner's computer, which has a real browser, once a month, on the 20th, and it never publishes anything by itself: it opens a pull request, and merging it is the approval.
+This is what the scheduled run does. It runs on the owner's computer, which has a real browser, on the 1st, 16th and 23rd of March, June, September and December, when the issuers announce the next quarter, and it never publishes anything by itself: it opens a pull request, and merging it is the approval.
 
 1. `node check.mjs` lists the quarters that should be in the calendar and aren't (`missingQuarters`), and catalog cards that rotate but are in no program or choice (`uncoveredCards`).
 2. For each missing quarter, read the issuer's announcement named in `sources.json`:
